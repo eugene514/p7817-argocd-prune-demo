@@ -1,0 +1,12 @@
+apiVersion: storage.loft.sh/v1
+kind: Cluster
+metadata:
+  name: loft-cluster
+spec:
+  config: {}
+  description: This is the local Kubernetes cluster where vCluster Platform is installed
+    in
+  displayName: Local Cluster
+  local: true
+  managementNamespace: vcluster-platform
+
